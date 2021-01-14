@@ -4,4 +4,11 @@ Jack's Journal Entries
 
 = 1. Preparation =
 
-== 1.1 Setup Environment ==
+== 1.1 Account Setup ==
+
+* Post issues on the student wiki
+* Setup student wiki page, setup journal page
+* Add links to my wiki page and repo to the student wiki page
+* Download and install Docker for Mac and run the tutorial
+* Create an R studio git repo with [[https://github.com/bcb420-2021/General_course_prep]]
+* Create image and container from the bcb420 docker file

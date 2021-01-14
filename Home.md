@@ -1,5 +1,8 @@
 Welcome to the Sijie_Xu wiki!
 
+__TOC__
+
+= Introduction =
 
 * Practice basic editing syntax by putting contents on your User Page:
     * enter your name,
@@ -13,8 +16,7 @@ Welcome to the Sijie_Xu wiki!
     * Similarly, create an "insights!" page on a subpage to your User Page and add some placeholder text. That will be expanded when you work through the insights! unit.
     * Play around some more. Feel free to ask how to go about achieving a particular effect that you may have seen elsewhere.
 
+= Jack's Journal =
 
 * Jack's Journal : [[User:JackXu2333/Journal]]
 
-
-{{CC-BY}}

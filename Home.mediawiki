@@ -11,5 +11,5 @@ __TOC__
 
 == Jack's Journal ==
 
-* [[User:JackXu2333/Journal | Journal]]
+* [[SijieXuJournal | Journal]]
 

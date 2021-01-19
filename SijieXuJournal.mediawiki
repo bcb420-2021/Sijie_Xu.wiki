@@ -10,5 +10,15 @@ Jack's Journal Entries
 * Setup student wiki page, setup journal page
 * Add links to my wiki page and repo to the student wiki page
 * Download and install Docker for Mac and run the tutorial
-* Create an R studio git repo with [[https://github.com/bcb420-2021/General_course_prep]]
+* Follow instruction on [[https://bcb420-2021.github.io/R_basics/r-install.html#r_docker | R docker]], and run the following in the terminal
+<pre>
+docker run -e PASSWORD=changeit   
+-v "$(pwd)":/home/rstudio/projects   -p 8787:8787  
+risserlin/bcb420-base-image:winter2021
+</pre>
 * Create image and container from the bcb420 docker file
+* Create sample notebook
+
+== 1.2 Plagiarism and Academic Integrity ==
+
+

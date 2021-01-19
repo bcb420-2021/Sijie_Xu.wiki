@@ -11,5 +11,5 @@ __TOC__
 
 == Jack's Journal ==
 
-* [[Journal 1 Preparation | Journal]]
+* [[Journal 1 Preparation | Journal 1. Preparation]]
 

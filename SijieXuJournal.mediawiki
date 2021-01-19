@@ -6,6 +6,17 @@ Jack's Journal Entries
 
 == 1.1 Account Setup ==
 
+''' Objective '''
+
+Setup account and learn the basis of docker.
+
+''' Time estimated '''
+
+Time estimated: 1 hour; taken 2 hours;
+Date started: 2020-01-14; completed: 2020-01-14
+
+''' Progress '''
+
 * Post issues on the student wiki
 * Setup student wiki page, setup journal page
 * Add links to my wiki page and repo to the student wiki page
@@ -19,6 +30,23 @@ risserlin/bcb420-base-image:winter2021
 * Create image and container from the bcb420 docker file
 * Create sample notebook
 
+''' Conclusion and outlook '''
+
+* Docker is a vertical machine on a single application, it is useful for setting up multiple coding environments for testing and developing.  
+
 == 1.2 Plagiarism and Academic Integrity ==
+
+''' Objective '''
+
+Setup account and learn the basis of docker.
+
+''' Time estimated '''
+
+Time estimated: 1 hour; taken 2 hours;
+Date started: 2020-01-18; completed: 2020-01-18
+
+''' Progress '''
+
+''' Conclusion and outlook '''
 
 

@@ -18,7 +18,7 @@ Date started: 2020-01-25; completed: 2020-01-25
 * Revisit the [http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Sijie_Xu/Journal#3.3_Learning_Unit:_BIN-Storing_data_.28Recap.29 BIN-Storing Data] from BCH411
 * Read the course notes on [https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf Databases]
 * Read abstract from [https://academic.oup.com/nar/issue/49/D1 NAR database issues]
-* Read [[https://pubmed.ncbi.nlm.nih.gov/28053160/ The 24th annual Nucleic Acids Research database issue: a look back and upcoming changes] on pubmed
+* Read [https://pubmed.ncbi.nlm.nih.gov/28053160/ The 24th annual Nucleic Acids Research database issue: a look back and upcoming changes] on pubmed
 * Attempt access on [https://academic.oup.com/nar/issue/49/W1 Web Service Issue of NAR], page not found
 
 ''' Conclusion and outlook '''

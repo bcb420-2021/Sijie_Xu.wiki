@@ -12,4 +12,5 @@ __TOC__
 == Jack's Journal ==
 
 * [[Journal 1 Preparation | Journal 1. Preparation]]
+* [[Journal 2 Basic | Journal 2. Bioinformatic Basic]]
 

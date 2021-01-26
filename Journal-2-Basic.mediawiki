@@ -1,0 +1,59 @@
+__TOC__
+
+= 2. Bioinformatics Basics =
+
+== 2.1 Bioinformatics Databases ==
+
+''' Objective '''
+
+Learn the principles and general aspects regarding current bioinformatics databases and web services. 
+
+''' Time estimated '''
+
+Time estimated: 1 hour; taken 2 hours;
+Date started: 2020-01-25; completed: 2020-01-25
+
+''' Progress '''
+
+* Revisit the [[http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Sijie_Xu/Journal#3.3_Learning_Unit:_BIN-Storing_data_.28Recap.29 BIN-Storing Data]] from BCH411
+* Read the course notes on [[https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf Databases]]
+* Read abstract from [[https://academic.oup.com/nar/issue/49/D1 NAR database issues]]
+* Read [[https://pubmed.ncbi.nlm.nih.gov/28053160/ The 24th annual Nucleic Acids Research database issue: a look back and upcoming changes]] on pubmed
+* Attempt access on [[https://academic.oup.com/nar/issue/49/W1 Web Service Issue of NAR]], page not found
+
+''' Conclusion and outlook '''
+
+* Docker is a vertical machine on a single application, it is useful for setting up multiple coding environments for testing and developing.  
+
+== 1.2 Plagiarism and Academic Integrity ==
+
+''' Objective '''
+
+Understand the disclosure policy for the course.
+
+''' Time estimated '''
+
+Time estimated: 1 hour; taken 1.2 hours;
+Date started: 2020-01-18; completed: 2020-01-18
+
+''' Progress '''
+
+* Revisit the  [https://www.academicintegrity.utoronto.ca/smart-strategies/ Smart Strategies]
+* Revisit the article  [http://advice.writing.utoronto.ca/using-sources/how-not-to-plagiarize/ How Not to Plagiarize]
+* Revisit the links from writing advice [https://advice.writing.utoronto.ca/using-sources/quotations/ Using quotations]
+* Revisit through a section of the  [https://bcb420-2021.github.io/General_course_prep/plagiarism.html Plagiarism] and [https://advice.writing.utoronto.ca/using-sources/documentation/ Standard Documentation Formats] 
+* Write model of the following type of references, results are as follow
+
+''' Result '''
+
+* Cite a procedure in the methods section of a journal article in a technical report;  Premack, D. (2007). Human and animal cognition: Continuity and discontinuity. ### Proceedings of the National Academy of Sciences of the United States of America, 194 , 13861-13867. doi:10.1073/pnas.0706147104
+
+* A piece of code you found in a StackOverflow article, as you would put it as acomment into computer code; Procter, M. (n.d.) ### How to save a data frame as CSV to a user selected location using tcltk. Retrieved Sep 30, 2020 from https://stackoverflow.com/questions/15956183/how-to-save-a-data-frame-as-csv-to-a-user-selected-location-using-tcltk
+
+* Some contents from a classmate’s journal that you incoporate into your own journal; May S. (n.d.) ### May’s Journal. Retrieved Sep 30, 2020 from URL
+
+''' Conclusion and outlook '''
+
+* It is necessary to acquire the proper way to perform quoting in reports and student wiki and the proper guidelines for academic standards. It is also important to understand the extension of reusing code in the course. 
+
+

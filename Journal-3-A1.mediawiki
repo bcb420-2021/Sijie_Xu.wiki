@@ -1,0 +1,26 @@
+__TOC__
+
+= 3. Data set selection and initial Processing  =
+
+''' Objective '''
+
+Prepare a Notebook that will produce a clean, normalized dataset that will be used for the remaining assignments in this course.
+
+
+''' Time estimated '''
+
+Time estimated: 1 hour; taken 2 hours;
+Date started: 2020-01-25; completed: 2020-01-25
+
+''' Progress '''
+
+* Revisit the [http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Sijie_Xu/Journal#3.3_Learning_Unit:_BIN-Storing_data_.28Recap.29 BIN-Storing Data] from BCH411
+* Read the course notes on [https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Databases.pdf Databases]
+* Read abstract from [https://academic.oup.com/nar/issue/49/D1 NAR database issues]
+* Read [https://pubmed.ncbi.nlm.nih.gov/28053160/ The 24th annual Nucleic Acids Research database issue: a look back and upcoming changes] on pubmed
+* Attempt access on [https://academic.oup.com/nar/issue/49/W1 Web Service Issue of NAR], page not found
+
+''' Conclusion and outlook '''
+
+* A Database consists of query systems, interfaces, storage management and data objects. These subsystems help maintain the flows and usages of data.
+* We ought to always implement ACID requirements in choosing database systems. 

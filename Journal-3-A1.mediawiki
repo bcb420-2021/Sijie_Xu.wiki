@@ -19,7 +19,7 @@ Data Exploration
 * Use GEOmetadb to explore the coefficients and datasize 
 * Visit [https://www.ncbi.nlm.nih.gov/gds/ NCBI GEO website] and turn on advance SQL searching
 * Explore option with related to miRNA or BRCA, identified data of interest [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89225 GSE89225]  
-* Read paper on NCBI [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5134901/pdf/nihms827501.pdf Regulatory T cells exhibit distinct features in human breast cancer]regarding the data of interest
+* Read paper on NCBI [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5134901/pdf/nihms827501.pdf Regulatory T cells exhibit distinct features in human breast cancer] regarding the data of interest
 * Locate and fill the data of selection on the student wiki
 * Download data using GEOquery package 
 * Preform data extraction on the result from Illumina HiSeq 2500 (Homo sapiens) platform 

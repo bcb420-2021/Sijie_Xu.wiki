@@ -25,6 +25,17 @@ Data Exploration
 * Preform data extraction on the result from Illumina HiSeq 2500 (Homo sapiens) platform 
 * Save raw data as rds object
 
+Data Observation & Normalization 
+* Extract sample detail from the sample name by delimiter "_", structured as "cell-type_sample-type-patient"
+* Use ggplot2 to plot boxplot and density plot of the geo data
+* Use edgeR to normalize the logged data 
+
+Data Mapping
+* Use DBI package to setup connection to use "ensembl" database
+* Use the data mart to map "ensembl_gene_id" to "hgnc_symbol"
+
+Detail code can be found [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420%20A1.Rmd  data cleaning rmd file]
+
 ''' Conclusion and outlook '''
 
 * A Database consists of query systems, interfaces, storage management and data objects. These subsystems help maintain the flows and usages of data.

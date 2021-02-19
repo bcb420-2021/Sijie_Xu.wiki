@@ -26,11 +26,13 @@ Data Exploration
 * Save raw data as rds object
 
 Data Observation & Normalization 
+
 * Extract sample detail from the sample name by delimiter "_", structured as "cell-type_sample-type-patient"
 * Use ggplot2 to plot boxplot and density plot of the geo data
 * Use edgeR to normalize the logged data 
 
 Data Mapping
+
 * Use DBI package to setup connection to use "ensembl" database
 * Use the data mart to map "ensembl_gene_id" to "hgnc_symbol"
 

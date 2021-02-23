@@ -48,9 +48,9 @@ Data Normalization
 * Calculate the absolute distance to mean value to "force" it into normal distribution, turns out it was not a good idea, remove the steps.
 * Use edgeR to normalize the transformed data
 
-Detail code can be found [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420%20A1.Rmd  data cleaning rmd file]
+Detail code can be found here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420%20A1.Rmd  data cleaning rmd file]
 
-
+<br>
 ''' Conclusion and outlook '''
 
 * The assignment focused on the data extraction and cleaning process of RNA seq analysis. Setup environment in the code is essential for duplication of the work. Also saving crucial results as rds is a great method for reducing runtime.

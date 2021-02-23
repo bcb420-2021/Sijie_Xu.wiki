@@ -8,8 +8,8 @@ Prepare a Notebook that will produce a clean, normalized dataset that will be us
 
 ''' Time estimated '''
 
-Time estimated: 2 days; taken 2 hours;
-Date started: 2020-02-16; completed: 
+Time estimated: 2 days; taken 7 days;
+Date started: 2020-02-16; completed 2020-02-23: 
 
 ''' Progress '''
 
@@ -30,25 +30,28 @@ Data Cleaning
 
 * Extract sample detail from the sample name by delimiter "_", structured as "cell-type_sample-type-patient"
 * Perform NA test to the data set, find zero NA cell existed in the data frame
-* Find gene associated with zero reads, identified 16306 rows, it is about 1/4 of the data set, choose to remove these values
+* Perform search for duplications, zero duplications found
+* Perform search for gene id not in ensemble format, delete 5 such occurrences
+* Find gene associated with <10 reads, identified rows which is about 1/4 of the data set, choose to remove these values
 
 Data Mapping
 
 * Use DBI package to setup connection to use "ensembl" database
 * Use the data mart to map "ensembl_gene_id" to "hgnc_symbol"
-* Find out ~9000 (7%) of the data is missing hgnc symbol mapping, decide to keep these data 
+* Find out ~9000 (7%) of the data is missing hgnc symbol mapping, decide to remove these data 
+* Remove duplication of hgnc symbol
 
 Data Normalization 
 
 * Use ggplot2 to plot boxplot and density plot of the geo data
 * Find out bimodal distribution identity of the data
-* Calculate the absolute distance to mean value to "force" it into normal distribution
+* Calculate the absolute distance to mean value to "force" it into normal distribution, turns out it was not a good idea, remove the steps.
 * Use edgeR to normalize the transformed data
-
 
 Detail code can be found [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420%20A1.Rmd  data cleaning rmd file]
 
 ''' Conclusion and outlook '''
 
-* A Database consists of query systems, interfaces, storage management and data objects. These subsystems help maintain the flows and usages of data.
-* We ought to always implement ACID requirements in choosing database systems. 
+* The assignment focused on the data extraction and cleaning process of RNA seq analysis. Setup environment in the code is essential for duplication of the work. Also saving crucial results as rds is a great method for reducing runtime.
+
+* Different RNA seq analysis can product different model distribution, bimodal distribution is associated with BRCA datasets. Normalization such using EdgeR and Deseq is an important steps in removing batch effect.  

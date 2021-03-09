@@ -36,12 +36,14 @@ Date started: 2020-03-09; completed 2020-02-23:
 ## "Allograft Rejection" are shown in wiki pathways, which is considered part of the immune response 
 
 # How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
-## There are 283 genes of interest among the genesets of 2326 genes under the "Immune System" for the GO biological process
-## There are 222 genes of interest in the genesets of 2116 genes under the "Immune System" for the Reactome
-## There are 33 genes of interest in the genesets of 89 genes under the "Allograft Rejection" for the wiki pathways
+## The genesets of 2326 genes are under the "Immune System" for the GO biological process
+## The genesets of 2116 genes are under the "Immune System" for the Reactome
+## The genesets of 89 genes are under the "Allograft Rejection" for the wiki pathways
 
 # How many genes from our query are found in the above genesets?
-
+## There are 283 genes of interest among the genesets under the "Immune System" for the GO biological process
+## There are 222 genes of interest in the genesets under the "Immune System" for the Reactome
+## There are 33 genes of interest in the genesets under the "Allograft Rejection" for the wiki pathways
 
 # Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 

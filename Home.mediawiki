@@ -13,5 +13,6 @@ __TOC__
 
 * [[Journal 1 Preparation | Journal 1. Preparation]]
 * [[Journal 2 Basic | Journal 2. Bioinformatic Basic]]
-* [[Journal 3 A1 | Journal 3. Data set selection and initial Processing.]]
+* [[Journal 3 A1 | Journal A1. Data set selection and initial Processing.]]
+* [[Journal Homework | Journal Homework.]]
 

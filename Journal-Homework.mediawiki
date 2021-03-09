@@ -56,4 +56,5 @@ Date started: 2020-03-09; completed 2020-02-23:
 ## Since the terms are correlated to the immune pathways and T cells, its most likely to represent type of Immunoreactive subtype 
 
 # Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
-## TFEC is disassociated with any terms in the 5~200 terms result, but it is highlighted under some electronic annotation, and reviewed computational analysis in a case of full results.  
+## TFEC is disassociated with any terms in the 5~200 terms result
+## However, it is highlighted under some electronic annotation, and reviewed computational analysis in a case of full results, namely "respond to stress" and "respond to stimulus"

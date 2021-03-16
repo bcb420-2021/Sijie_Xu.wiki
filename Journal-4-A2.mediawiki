@@ -31,8 +31,8 @@ Thresholded over-representation analysis
 * Finish the interpretation
 * Update references using bibtex
 
-Detail code can be found here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420%20A1.Rmd  A1 Code]
-Detail report can be access here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420-A1.html A1 Report]
+Detail code can be found here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/A2_SijieXu.Rmd A2 Code]
+Detail report can be access here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/A2_SijieXu.html A2 Report]
 
 <br>
 ''' Conclusion and outlook '''

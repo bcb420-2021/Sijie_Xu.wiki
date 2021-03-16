@@ -48,7 +48,7 @@ Data Normalization
 * Calculate the absolute distance to mean value to "force" it into normal distribution, turns out it was not a good idea, remove the steps.
 * Use edgeR to normalize the transformed data
 
-Detail code can be found here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420%20A1.Rmd  A1 Code]
+Detail code can be found here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/A1_SijieXu.Rmd  A1 Code]
 Detail report can be access here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420-A1.html A1 Report]
 
 <br>

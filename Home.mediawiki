@@ -14,5 +14,6 @@ __TOC__
 * [[Journal 1 Preparation | Journal 1. Preparation]]
 * [[Journal 2 Basic | Journal 2. Bioinformatic Basic]]
 * [[Journal 3 A1 | Journal A1. Data set selection and initial Processing.]]
+* [[Journal 4 A2 | Journal A2. Differential Gene expression and Preliminary ORA.]]
 * [[Journal Homework | Journal Homework.]]
 

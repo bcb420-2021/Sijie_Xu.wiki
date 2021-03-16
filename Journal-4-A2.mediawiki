@@ -1,0 +1,43 @@
+__TOC__
+
+= 4. Differential Gene expression and Preliminary ORA  =
+
+''' Objective '''
+
+Prepare a Notebook that take the normalized expression data that was created in Assignment #1 and rank your genes according to differential expression. Once your list is ranked you will perform thresholded over-representation analysis to highlight dominant themes in your top set of genes.
+
+''' Time estimated '''
+
+Time estimated: 2 days; taken 3 days;
+Date started: 2020-03-12; completed 2020-03-15: 
+
+''' Progress '''
+
+Differential Gene Expression
+
+* Alter A1 to export cleaned file in rds format
+* Setup A2 R notebook and commit
+* Create workflow image, density plot and boxplot for initial data visualization 
+* Create differential expression model with sample_type (simple model), sample_type + patient (complex model) in limma package, with sample_type in QLF model under EdgeR model
+* Construct MDS plot for simple vs complex, limma vs edgeR, decided to use edgeR model since it identifies more genes under significant range while aligning better with the original research
+* Construct MA plots for edgeR model visualizing the number of up/down-regulated genes
+* Construct MA plots for complex model for demonstrating the variation between individuals 
+
+Thresholded over-representation analysis
+
+* Export the up/down regulated genes and put in the [https://biit.cs.ut.ee/gprofiler/gost G:profiler]
+* Choose Benjamini-Hochberg FDR method under g:profiler, and select GO: Biological Process, KEGG, Reactome and WikiPathways as data source
+* Run query, export result as png and load into the report
+* Finish the interpretation
+* Update references using bibtex
+
+Detail code can be found here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420%20A1.Rmd  A1 Code]
+Detail report can be access here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/BCB420-A1.html A1 Report]
+
+<br>
+''' Conclusion and outlook '''
+
+* Sourcing other rmarkdown file in a rmarkdown file needs to suppress duplicates code chunk, since the "setup" chunk is likely to be duplicated
+* MA plot is a useful plot in showing of the up/down regulated genes and can be used as a way to finding potential mistake in the analysis 
+* cbind() will convert "." into "-" in some cases, should be careful when using the function
+* The big differential expression in individual patient can cause potential issues in the analysis, should choose carefully between models as the results can be very different

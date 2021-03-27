@@ -21,7 +21,7 @@ Understands multiple hypothesis testing and practice using g:profile.
 ''' Time estimated '''
 
 Time estimated: 2 hours; taken 7 days;
-Date started: 2020-03-09; completed 2020-02-23: 
+Date started: 2020-03-09; completed 2020-03-16: 
 
 ''' Progress '''
 
@@ -58,3 +58,31 @@ Date started: 2020-03-09; completed 2020-02-23:
 # Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
 ## TFEC is disassociated with any terms in the 5~200 terms result
 ## However, it is highlighted under some electronic annotation, and reviewed computational analysis in a case of full results, namely "respond to stress" and "respond to stimulus"
+
+= Homework 3 Practise using GSEA  =
+
+''' Objective '''
+
+Perform a GSEA preranked analysis, practices for assignmengt 3
+
+''' Time estimated '''
+
+Time estimated: 2 hours; taken 8 days;
+Date started: 2020-03-19; completed 2020-03-27: 
+
+''' Progress '''
+
+* Visit [https://www.gsea-msigdb.org/gsea/index.jsp GSEA], download GSEA for MacOS and install
+* Download [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk MesenvsImmuno_RNASeq_ranks.rnk] file
+* Download [http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/Human_GOBP_AllPathways_no_GO_iea_March_01_2021_symbol.gmt] file using wget tool
+* Open GSEA, load rnk and gmt file, perform GSEKprerank procedure, with maximum geneset size of 200 and minimum geneset size of 15, turn off remap/collapse, and collect result:  
+
+''' Discussion '''
+
+# Explain the reasons for using each of the above parameters.
+
+
+# What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
+## What is its pvalue, ES, NES and FDR associated with it.
+## How many genes in its leading edge?
+## What is the top gene associated with this geneset.

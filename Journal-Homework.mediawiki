@@ -80,9 +80,33 @@ Date started: 2020-03-19; completed 2020-03-27:
 ''' Discussion '''
 
 # Explain the reasons for using each of the above parameters.
-
-
+## The maximum geneset size are set to 200 for reaching a reasonable runtime, while the minimum are set to 15 to avoid unrelated false positive results from low size genesets. The remap/collapse are set to off because the ranking file has already been mapped to hgnc symbols. 
 # What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
-## What is its pvalue, ES, NES and FDR associated with it.
-## How many genes in its leading edge?
-## What is the top gene associated with this geneset.
+## The top gene set returned for Mesenchymal sub type is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION", and for the Immunoreactive subtype is the "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE". 
+## What is its pvalue, ES, NES and FDR associated with it, how many genes in its leading edge? What is the top gene associated with this geneset {|
+!width="20%"| Subtype
+!width="12%"| P-value
+!width="12%"| ES
+!width="12%"| NES
+!width="12%"| FDR
+!width="12%"| Leading edge genes
+!width="20%"| Top gene
+|-
+| Mesenchymal
+| 0.00
+| 0.86
+| 2.57
+| 0.00
+| 145
+| FBN1
+|-
+| Immunoreactive
+| 0.00
+| -0.86
+| -2.93
+| 0.00
+| 79
+| GBP4
+|-} 
+
+

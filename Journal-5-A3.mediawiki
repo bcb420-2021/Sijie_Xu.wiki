@@ -1,0 +1,48 @@
+__TOC__
+
+= 5. Data set Pathway and Network Analysis  =
+
+''' Objective '''
+
+Prepare a Notebook that take the ranked data that was created in Assignment #2 and perform non-thresholded pathway analysis. Summarize and visualize the results using Cytoscape and the Enrichment map pipeline.
+
+''' Time estimated '''
+
+Time estimated: 2 days; taken 3 days;
+Date started: 2020-04-01; completed 2020-04-04: 
+
+''' Progress '''
+
+* Alter A2 to explore .rnk file
+* Summarize A2/A1 and load into A3
+
+Non-thresholded Gene set Enrichment Analysis
+
+* Download and setup GSEA in working directory 
+* Using httl package to Pull gmt file with GOBP pathways and does not include terms inferred from electronic annotations(IEA) from the Bader lab
+* Run GSEA using command line in R, command-line version 4.1.0 lasted updated 03/01/2021. GSEA is set to run with gene sets of size 15 ~ 200
+* Load result tsv file, and compare the result with thresholded analysis. 
+
+Visualize Gene set Enrichment Analysis in Cytoscape
+
+* Download Cytoscape, install Enrichment Map App / Auto Annotate App
+* Perform enrichment analysis using EnrichmentMap app under Cytoscape App section, run from R code with RCy3 package
+* Annotated the network using AutoAnnotate app in Cytoscape and set all parameter to default, the annotation is set to annotate the entire network, with "layout network to prevent cluster overlap." Additionally, the cluster is identified using the cluster maker app with the MCL cluster algorithm, calculated with the similarity_coefficient, GS_DESCR is used as cluster annotation. Finally, the image is re-organized into a matrix form for better presentation; the cluster's fill colour is set to light grey while the shape is set to box. 
+* Set publication-ready to TRUE and re-comply
+* Set summarized network with clustered only, export the clustered image and the nodes chart
+* Interpret the result
+
+Dark matter analysis
+
+* Reload rank file, expression data file from A1, A2
+* Filter enrichment map result with FDR threshold set to 0.001
+* Draw the Venn Diagram accordingly
+* Draw a heatmap of any significant genes that are not annotated to any of the pathways returned in the enrichment analysis (dark matter 1)
+* Draw a heatmap of any significant genes that are not annotated to any pathways in entire set of pathways used for the analysis (dark matter 2)
+* Visualize both dark matter sections with Heatmap function from A2
+
+Detail code can be found here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/A3_SijieXu.Rmd A3 Code]
+Detail report can be access here: [https://github.com/bcb420-2021/Sijie_Xu/blob/main/A3_SijieXu.html A3 Report]
+
+<br>
+''' Conclusion and outlook '''

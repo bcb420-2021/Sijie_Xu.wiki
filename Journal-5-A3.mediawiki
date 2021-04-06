@@ -51,4 +51,4 @@ Detail report can be access here: [https://github.com/bcb420-2021/Sijie_Xu/blob/
 * On the other hand, the results from the threshold method align with the output from the original paper. However, the CCR8 gene is highlighted in the original paper, but it is not part of our thresholded list. This could be because of differences in choosing significant levels (the original article decide to use a = 0.05) and differences in gene mappings. The mapping list is slightly different in 2021 compared to 2017 when the paper was initially published. Other pathways identified, such as "Type 1 IFNs" and "DNA damage response (DDR)," are identified by both enrichment analysis and the thresholded analysis, as discussed in the GSEA result. 
 * The analysis procedure through the three assignment is very helpful in finding insights regards to the differential expression data. I was amazed by how the enrichment analysis with gsea and enrichment map can dig up hidden information from the non-significantly expressed data. I am looking forward to revisiting these tools again in the future. 
 
-{{CC:BY}}
+{{CCBY}}

@@ -1,16 +1,29 @@
 __TOC__
 
-= Homework 1 Differential gene expression analysis  =
+= Homework 1 Finding Annotation Data set  =
 
 ''' Objective '''
 
+* Learn the process of finding annotation data set for human genes
 
 ''' Time estimated '''
 
-Time estimated: 2 hours; taken 7 days;
-Date started: 2020-03-09; completed 2020-02-23: 
+Time estimated: 2 hours; taken 38 days;
+Date started: 2020-03-01; completed 2020-04-09: 
 
 ''' Progress '''
+
+* Locate mirBase [http://www.mirbase.org/ mirBase]
+* Answer questions regarding to the annotation database
+
+''' Discussion & Conclusion '''
+
+* mirBase is a searchable database of published miRNA sequences and annotation, which offers microRNA sequences, and motif structure annotation. 
+* The most recent release was in October 2018, it was published in the UK. 
+* This database is updating regularly in a slow pace, with many references to recent research.
+* Data is downloaded for individual microRNA, or packs of RNAs, more can be found [http://www.mirbase.org/cgi-bin/browse.pl here].
+* The data is microRNA based, for each microRNA, data can be extracted in faste form, or bed file for gene annotation.
+* For each microRNA there is a unique identifier and page which display its information, and links to other studies, such as the [http://www.mirbase.org/cgi-bin/mirna_entry.pl?acc=atr-MIR8551 Amborella trichopoda miR8551 stem-loop] .
 
 = Homework 2 Annotation Resources and Simple Enrichment  =
 
